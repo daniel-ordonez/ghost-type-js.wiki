@@ -23,5 +23,7 @@ ghost.Type( "my text" );
 ```
 And it will start typing.
 
-See this [live example](https://codepen.io/daniel-ordonez/full/WMLGQo/) on codepen.io
+See the [live example](https://codepen.io/daniel-ordonez/full/WMLGQo/) on codepen.io or the [GhostTypeJS](https://daniel-ordonez.github.io/ghost-type-js) page.
+
+For more advanced use, check the [API](https://github.com/daniel-ordonez/ghost-type-js/wiki/API) page.
 
